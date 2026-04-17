@@ -1,0 +1,410 @@
+*{margin: 0px;
+padding: 0px;
+box-sizing: border-box;
+}
+@font-face { 
+font-family: 'blackbeard';
+src: url('fuentes/blackbeard') format('truetype');
+}
+
+html, body { margin: 0;
+padding: 0;
+min-height: 100vh;
+width: 100%;
+}
+
+.BOTONES {display: flex;
+justify-content: flex-end;
+align-items: flex-start;
+gap: 20px;
+padding: 10px;
+flex-wrap: nowrap;
+position: static;
+}
+.BOTONES-GRUPO { display: flex;
+justify-content: center;
+flex-wrap: nowrap;
+gap: 20px;
+width: 100px;
+margin-right: 300px;
+}
+.boton1 { width: 60px;
+height: 20px;
+margin-left: 920px;
+position: static;
+}
+.boton2 { width: 90px;
+height: 20px;
+margin-right: 450px;
+position: static;
+}
+.GRUPO1 {display: flex;
+flex-direction: column;
+align-items: center;
+gap: 30px;
+min-width: 250px;
+margin-right: 300px;
+}
+.figura1 {width: 460px;
+position: static;
+margin-right: 1330px;
+}
+
+
+.BOTONES-GRUPO { display: flex;
+justify-content: center;
+flex-wrap: nowrap;
+gap: 20px;
+width: 100px;
+}
+.boton3 {width: 60px;
+height: 20px;
+margin-left: 230px;
+}
+.boton4 {width: 60px;
+height: 20px;}
+.boton5 {width: 60px;
+height: 20px;}
+.boton6 {width: 550px;
+height:40px;
+margin-left: 70px;
+}
+
+.GRUPO2 { display: flex;
+flex-direction: column;
+align-items: center;
+gap: 60px;
+min-width: 250px;
+}
+.figura2 {width: 610px;
+margin-top: 17px;
+margin-right: 500px;
+position: static;
+}
+
+.LINEA1 { width: 995px;
+height: 10px;
+position: absolute;
+}
+
+
+
+.LOGO { display: flex;
+justify-content: left;
+position: relative;
+gap: 10px;
+}
+.figura3 { width: 100px;
+height: auto;
+margin-left: 30px;
+}
+.letra1 {width: auto;
+margin-top: 50px;
+font-family: 'Blackbeard';
+}
+.letra2 { width: auto;
+margin-left: 300px;
+}
+.color1 { width: auto;
+position: absolute;
+margin-left: 450px;
+
+}
+.zpPRINCIPAL { display: flex;
+justify-content: center;
+position: relative;
+}
+.figura4 { width: 350px;
+height: auto;
+}
+
+.LINEA2 { width: 995px;
+height: 10px;
+}
+
+
+
+.ZAPATILLAS {display: flex;
+gap: 20px;
+position: relative;
+width: 30px;
+}
+.ZAP1 { z-index: 0px;}
+.letra3 {width: auto;
+position: absolute;
+margin-left: 60px;
+margin-top: 40px;
+}
+.figura5 {width: 140px;
+margin-left: 175px;
+}
+.figura6 { width: 250px;
+margin-left: 20px;
+height: 60px
+} 
+.RECTA1 { height: 211px;
+width: auto;
+}
+
+.ZAP2 {z-index: 0px;}
+.letra4 {width: auto;
+position: absolute;
+margin-left: 60px;
+margin-top: 40px;
+}
+.figura7 {width: 140px;
+margin-left: 130px;
+}
+.figura8 {width: 250px;
+margin-left: 20px;
+height: 60px;
+}
+.RECTA2 { height: 211px;
+width: auto;
+}
+
+
+.ZAP3 {z-index: 0px;}
+.letra5 {width: auto;
+position: absolute;
+margin-left: 60px;
+margin-top: 40px;
+}
+.figura9 { width: 140px;
+margin-left: 130px;
+}
+.figura10 { width: 250px;
+margin-left: 40px;
+height: 60px;
+}
+
+.LINEA3 { width: 995px;
+height: 10px;
+position: absolute;
+}
+
+
+
+.REDESSOCIALES { display: flex;    
+justify-content: right;
+align-items: center;
+gap: 30px;
+padding: 20px; 
+position: relative;
+}
+.REDESSOCIALES img { height: 90px;        
+width: 90px;
+}
+.figura11 { width: 90px;  height: 90px; 
+margin-left: 50px;                 
+}
+.figura12 { width: 90px; 
+height: 90px; 
+margin-left: 50px;                 
+}
+.figura13 { width: 90px;  
+height: 90px; 
+margin-left: 50px;                 
+}
+
+
+@media (max-width: 765px) {
+
+
+/*menu*/
+.BOTONES {display: flex;
+justify-content: flex-end;
+align-items: flex-start;
+gap: 10px;
+padding: 10px;
+flex-wrap: nowrap;
+position: absolute;
+}
+.BOTONES-GRUPO {display: flex;
+justify-content: center;
+flex-wrap: nowrap;
+gap: 20px;
+width: 100px;
+margin-right: 300px;
+}
+.boton1 { width: 60px;
+height: 20px;
+margin-right: 200px;
+}
+.boton2 { width: 90px;
+height: 20px;
+margin-left: 850px;
+position: absolute;
+}
+.figura1 {width: 410px;
+height: 35px;
+margin-top: 0px;
+margin-right: 605px;
+}
+
+.boton3 {width: 60px;
+height: 20px;
+margin-right: 0px;
+margin-top: 50px;
+}
+.boton4 {width: 60px;
+height: 20px;
+margin-top: 50px;
+margin-right: 0px;
+}
+.boton5 {width: 60px;
+height: 20px;
+margin-top: 50px;
+margin-right: 0px;
+}
+.boton6 {width: 650px;
+height: 30px;
+margin-right: 500px;
+margin-top: 50px;
+}
+.figura2 {width: 390px;
+height: 30px;
+margin-top: 65px;
+margin-right: 1670px;
+position: static;
+}
+
+
+
+.LINEA1 { width: 405px;
+height: 10px;
+margin-top: 120px;
+position: relative;
+}
+
+
+
+/*logo y zapa principal*/
+.figura3 { width: 80px;
+height: 90px;
+margin-left: 5px;
+margin-top: 5px;
+}
+.letra1 {width: 300px;
+margin-top: 50px;
+font-family: 'Blackbeard';
+}
+.letra2 { width: 500px; 
+margin-left: 30px;
+}
+.figura4 { width: 250px;
+margin-right: 10px;
+}
+.color1 { display: block;
+margin: 0px;
+width: 390px;
+margin-top: 30px;
+margin-left: 10px;
+}
+
+
+
+.LINEA2 { width: 405px;
+position: relative;
+height: 10px;
+}
+
+
+
+/*zapatillas*/
+.ZAPATILLAS {flex-direction: column;
+}
+.letra3 {width: 20px;
+margin-left: 95px;
+}
+.figura5 {width: 80px;
+position: absolute;
+margin-left: 200px;
+margin-top: 20px;
+}
+.figura6 { width: 250px;
+margin-left: 80px;
+margin-top: 70px;
+height: 40px
+} 
+
+.RECTA1 { width: 8px;
+margin-left: 395px;
+position: absolute;
+}
+
+.letra4 {width: auto;
+margin-left: 90px;
+margin-top: 30px;
+}
+.figura7 {width: 90px;
+position: absolute;
+margin-left: 190px;
+margin-top: 30px;
+}
+.figura8 {width: 250px;
+margin-left: 80px;
+height: 40px;
+margin-top: 85px;
+}
+
+.RECTA2 { width: 8px;
+position: absolute;
+margin-left: 395px;
+margin-top: 240px;
+}
+
+.letra5 {width: auto;
+margin-left: 100px;
+margin-top: 40px;
+}
+.figura9 { width: 130px;
+position: absolute;
+margin-left: 190px;
+margin-top: 10px;
+}
+.figura10 { width: 250px;
+margin-left: 80px;
+height: 40px;
+margin-top: 80px;
+}
+
+
+
+.LINEA3 { position: relative;
+width: 405px;
+height: 10px;
+margin-top: 50px;
+margin-left: 5px;
+}
+
+
+
+/*redes sociales*/
+.contacto { margin-right: 100px;
+}
+.frase { position: absolute;
+width: 300px;
+margin-right: 30px;
+margin-top: 220px;
+}
+.figura11 { position: absolute;
+width: 90px;  
+height: 90px; 
+margin-right: 300px;
+margin-top: 400px;               
+}
+.figura12 { position: absolute;
+width: 90px; 
+height: 90px; 
+margin-right: 150px;
+margin-top: 400px;               
+}
+.figura13 { position: absolute;
+width: 90px;  
+height: 90px; 
+margin-right: 2px; 
+margin-top: 400px;                
+}
+}
+

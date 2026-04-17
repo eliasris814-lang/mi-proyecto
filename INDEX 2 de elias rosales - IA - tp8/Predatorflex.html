@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Predatorflex - JUNGLE FORCE</title>
+    <link rel="stylesheet" href="ASSET/Modificaciones.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="main-header">
+        <nav class="navbar">
+            <div class="nav-left">
+                <button class="nav-btn" aria-label="Search">
+                    <i class="fas fa-search"></i> Buscar
+                </button>
+                <button class="nav-btn" aria-label="Location">
+                    <i class="fas fa-map-marker-alt"></i> Ubicación
+                </button>
+            </div>
+            
+            <div class="nav-right">
+                <button class="nav-btn category-btn">Hombres</button>
+                <button class="nav-btn category-btn">Mujeres</button>
+                <button class="nav-btn category-btn">Niños</button>
+                <button class="nav-btn auth-btn">
+                    <i class="fas fa-user"></i> Registrate/Inicia sesión
+                </button>
+            </div>
+        </nav>
+        <div class="header-divider"></div>
+    </header>
+
+    <!-- Particle Effects Background -->
+    <div class="particles-container" id="particlesContainer"></div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Logo Section with Lightning Entrance -->
+        <section class="logo-section">
+            <div class="lightning-container">
+                <!-- Left Lightning Bolts -->
+                <div class="lightning left-lightning">
+                    <svg viewBox="0 0 120 220" class="lightning-bolt" preserveAspectRatio="none">
+                        <defs>
+                            <filter id="lightningGlow" x="-50%" y="-50%" width="200%" height="200%">
+                                <feGaussianBlur stdDeviation="1.5" result="coloredBlur"/>
+                                <feMerge>
+                                    <feMergeNode in="coloredBlur"/>
+                                    <feMergeNode in="SourceGraphic"/>
+                                </feMerge>
+                            </filter>
+                        </defs>
+                        <!-- Main jagged lightning path -->
+                        <polyline points="60,10 48,45 58,52 42,85 55,95 35,130 52,145 38,180 60,195 75,160 58,150 72,115 60,105 68,75 55,65 65,35 60,10" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#lightningGlow)"/>
+                        <!-- Inner bright core -->
+                        <polyline points="60,10 48,45 58,52 42,85 55,95 35,130 52,145 38,180 60,195 75,160 58,150 72,115 60,105 68,75 55,65 65,35 60,10" fill="none" stroke="currentColor" stroke-width="1" opacity="0.8"/>
+                    </svg>
+                </div>
+                <div class="lightning left-lightning delay-1">
+                    <svg viewBox="0 0 120 220" class="lightning-bolt" preserveAspectRatio="none">
+                        <defs>
+                            <filter id="lightningGlow2" x="-50%" y="-50%" width="200%" height="200%">
+                                <feGaussianBlur stdDeviation="1.5" result="coloredBlur"/>
+                                <feMerge>
+                                    <feMergeNode in="coloredBlur"/>
+                                    <feMergeNode in="SourceGraphic"/>
+                                </feMerge>
+                            </filter>
+                        </defs>
+                        <!-- Main jagged lightning path -->
+                        <polyline points="60,10 52,40 62,48 45,80 58,92 38,125 55,138 42,175 60,195 72,155 60,145 70,110 62,100 70,70 58,60 68,30 60,10" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#lightningGlow2)"/>
+                        <!-- Inner bright core -->
+                        <polyline points="60,10 52,40 62,48 45,80 58,92 38,125 55,138 42,175 60,195 72,155 60,145 70,110 62,100 70,70 58,60 68,30 60,10" fill="none" stroke="currentColor" stroke-width="1" opacity="0.8"/>
+                    </svg>
+                </div>
+
+                <!-- Logo Container (WITHOUT pulses) -->
+                <div class="logo-container">
+                    <div class="logo-wrapper">
+                        <img class="logo-img" src="ASSET/RECURSOS/LOGO.png" alt="Predatorflex Logo">
+                        <!-- Particle dots around logo -->
+                        <div class="logo-particles">
+                            <div class="particle-dot p-1"></div>
+                            <div class="particle-dot p-2"></div>
+                            <div class="particle-dot p-3"></div>
+                            <div class="particle-dot p-4"></div>
+                            <div class="particle-dot p-5"></div>
+                            <div class="particle-dot p-6"></div>
+                            <div class="particle-dot p-7"></div>
+                            <div class="particle-dot p-8"></div>
+                        </div>
+                    </div>
+                    <h1 class="brand-title">PREDATOR FLEX</h1>
+                </div>
+
+                <!-- Right Lightning Bolts -->
+                <div class="lightning right-lightning">
+                    <svg viewBox="0 0 120 220" class="lightning-bolt" preserveAspectRatio="none">
+                        <defs>
+                            <filter id="lightningGlow3" x="-50%" y="-50%" width="200%" height="200%">
+                                <feGaussianBlur stdDeviation="1.5" result="coloredBlur"/>
+                                <feMerge>
+                                    <feMergeNode in="coloredBlur"/>
+                                    <feMergeNode in="SourceGraphic"/>
+                                </feMerge>
+                            </filter>
+                        </defs>
+                        <!-- Main jagged lightning path (mirror of left) -->
+                        <polyline points="60,10 72,45 62,52 78,85 65,95 85,130 68,145 82,180 60,195 45,160 62,150 48,115 60,105 52,75 65,65 55,35 60,10" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#lightningGlow3)"/>
+                        <!-- Inner bright core -->
+                        <polyline points="60,10 72,45 62,52 78,85 65,95 85,130 68,145 82,180 60,195 45,160 62,150 48,115 60,105 52,75 65,65 55,35 60,10" fill="none" stroke="currentColor" stroke-width="1" opacity="0.8"/>
+                    </svg>
+                </div>
+                <div class="lightning right-lightning delay-1">
+                    <svg viewBox="0 0 120 220" class="lightning-bolt" preserveAspectRatio="none">
+                        <defs>
+                            <filter id="lightningGlow4" x="-50%" y="-50%" width="200%" height="200%">
+                                <feGaussianBlur stdDeviation="1.5" result="coloredBlur"/>
+                                <feMerge>
+                                    <feMergeNode in="coloredBlur"/>
+                                    <feMergeNode in="SourceGraphic"/>
+                                </feMerge>
+                            </filter>
+                        </defs>
+                        <!-- Main jagged lightning path -->
+                        <polyline points="60,10 68,40 58,48 75,80 62,92 82,125 65,138 78,175 60,195 48,155 60,145 50,110 58,100 50,70 62,60 52,30 60,10" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#lightningGlow4)"/>
+                        <!-- Inner bright core -->
+                        <polyline points="60,10 68,40 58,48 75,80 62,92 82,125 65,138 78,175 60,195 48,155 60,145 50,110 58,100 50,70 62,60 52,30 60,10" fill="none" stroke="currentColor" stroke-width="1" opacity="0.8"/>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Product Section -->
+        <section class="hero-section">
+            <div class="hero-content">
+                <h2 class="hero-title">the new slipper<br><span class="highlight">JUNGLE FORCE</span></h2>
+                <div class="hero-product">
+                    <!-- Claw Scratch Marks -->
+                    <div class="claw-marks">
+                        <div class="claw-mark left"></div>
+                        <div class="claw-mark center"></div>
+                        <div class="claw-mark right"></div>
+                    </div>
+                    <!-- NEON SHOE CONTAINER -->
+                    <div class="neon-shoe-container">
+                        <img class="hero-img" src="ASSET/RECURSOS/ZAP-1.png" alt="Jungle Force Slipper">
+                    </div>
+                </div>
+                <button class="like-btn" id="likeBtn" aria-label="Like this product">
+                    <i class="fas fa-heart"></i>
+                    <span class="like-count">0</span>
+                </button>
+            </div>
+            <div class="hero-accent"></div>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <!-- Products Grid Section -->
+        <section class="products-section">
+            <h2 class="section-title">Nuestras Zapatillas</h2>
+            
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <article class="product-card">
+                    <div class="product-header">
+                        <h3 class="product-name">TIGRIS STEP</h3>
+                        <button class="product-like-btn" aria-label="Like Tigris Step">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-image">
+                        <img src="ASSET/RECURSOS/ZAP-2.png" alt="Tigris Step Slipper">
+                    </div>
+                    <div class="product-accent">
+                        <img src="ASSET/RECURSOS/forma-4.png" alt="Design accent">
+                    </div>
+                    <!-- Neon corners -->
+                    <div class="neon-corner neon-top-left"></div>
+                    <div class="neon-corner neon-top-right"></div>
+                    <div class="neon-corner neon-bottom-left"></div>
+                    <div class="neon-corner neon-bottom-right"></div>
+                </article>
+
+                <!-- Product 2 -->
+                <article class="product-card">
+                    <div class="product-header">
+                        <h3 class="product-name">CLAW TRAX</h3>
+                        <button class="product-like-btn" aria-label="Like Claw Trax">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-image">
+                        <img src="ASSET/RECURSOS/ZAP-3.png" alt="Claw Trax Slipper">
+                    </div>
+                    <div class="product-accent">
+                        <img src="ASSET/RECURSOS/forma-4.png" alt="Design accent">
+                    </div>
+                    <!-- Neon corners -->
+                    <div class="neon-corner neon-top-left"></div>
+                    <div class="neon-corner neon-top-right"></div>
+                    <div class="neon-corner neon-bottom-left"></div>
+                    <div class="neon-corner neon-bottom-right"></div>
+                </article>
+
+                <!-- Product 3 -->
+                <article class="product-card">
+                    <div class="product-header">
+                        <h3 class="product-name">FURY TREAD</h3>
+                        <button class="product-like-btn" aria-label="Like Fury Tread">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-image">
+                        <img src="ASSET/RECURSOS/ZAP-4.png" alt="Fury Tread Slipper">
+                    </div>
+                    <div class="product-accent">
+                        <img src="ASSET/RECURSOS/forma-4.png" alt="Design accent">
+                    </div>
+                    <!-- Neon corners -->
+                    <div class="neon-corner neon-top-left"></div>
+                    <div class="neon-corner neon-top-right"></div>
+                    <div class="neon-corner neon-bottom-left"></div>
+                    <div class="neon-corner neon-bottom-right"></div>
+                </article>
+            </div>
+        </section>
+
+        <div class="section-divider"></div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-text">
+                <h3 class="contact-info">
+                    <i class="fas fa-phone"></i> CONTACTO: 2222-145637
+                </h3>
+                <p class="tagline">
+                    <i class="fas fa-quote-left"></i>
+                    Eleva tu estilo y conquista cada paso con nuestras zapatillas exclusivas
+                </p>
+            </div>
+            
+            <div class="social-links">
+                <a href="#" class="social-icon facebook" aria-label="Facebook">
+                    <img src="ASSET/RECURSOS/Facebook.png" alt="Facebook">
+                </a>
+                <a href="#" class="social-icon whatsapp" aria-label="WhatsApp">
+                    <img src="ASSET/RECURSOS/WhatsApp.png" alt="WhatsApp">
+                </a>
+                <a href="#" class="social-icon instagram" aria-label="Instagram">
+                    <img src="ASSET/RECURSOS/Intragram.png" alt="Instagram">
+                </a>
+            </div>
+        </div>
+        <div>HECHO POR ELIAS ROSALES</div>
+    </footer>
+
+    <script src="Untitled-1.js"></script>
+</body>
+</html>
